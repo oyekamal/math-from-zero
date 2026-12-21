@@ -1,3 +1,5 @@
 shots/
 refs/*.png
 __pycache__/
+PLAN.md
+refs/shot.py

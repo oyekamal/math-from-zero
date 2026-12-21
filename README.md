@@ -1,5 +1,7 @@
 # Math From Zero
 
+**Live site: https://math-from-zero-one.vercel.app/**
+
 An interactive course that takes you from counting to the math inside AI models. You learn each idea by dragging a drawing, predicting, then solving.
 
 77 lessons in 13 parts. Static site, no build step.
